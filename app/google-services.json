@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "651431241544",
+    "firebase_url": "https://posttes8-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "posttes8",
+    "storage_bucket": "posttes8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:651431241544:android:1627bf06ea4efd713cb57d",
+        "android_client_info": {
+          "package_name": "com.example.postest8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUL1C0Tw1Pr0NdORID4vXjLlwInnGngpk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
